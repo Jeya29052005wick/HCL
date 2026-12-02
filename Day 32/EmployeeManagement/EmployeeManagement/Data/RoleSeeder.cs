@@ -9,7 +9,7 @@ namespace EmployeeManagement.Data
         public static async Task SeedDataAsync(
             RoleManager<IdentityRole> roleManager,
             UserManager<ApplicationUser> userManager)
-        {s
+        {
             // Create roles
             string[] roles = { "Manager", "HR" };
 
